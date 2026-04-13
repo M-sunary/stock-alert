@@ -1,0 +1,19 @@
+{
+  "feishu_webhook": "https://open.feishu.cn/open-apis/bot/v2/hook/f60dbd35-70bf-42d0-9f70-0a7504e22eee",
+  "enabled": true,
+  "schedule_time": "09:35",
+  "threshold_morning": 30.0,
+  "threshold_closing": 15.0,
+  "stocks": [
+    {
+      "code": "002130",
+      "name": "沃尔核材",
+      "enabled": true
+    },
+    {
+      "code": "300058",
+      "name": "蓝色光标",
+      "enabled": true
+    }
+  ]
+}
